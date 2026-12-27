@@ -1,12 +1,6 @@
-# Rebuilds the finches site when a release changes, so the version next to
-# "Download for Windows" on /work/atorei matches the newest installer.
-#
-# Needs repository secrets (Settings > Secrets and variables > Actions):
-#   CF_DEPLOY_HOOK_MAIN  Cloudflare deploy hook for the main branch (live site)
-#   CF_DEPLOY_HOOK_DEV   optional, deploy hook for the dev branch (preview)
-# Each is the URL Cloudflare shows under Workers & Pages > finches >
-# Settings > Builds > Deploy Hooks. A missing secret is skipped.
-name: Rebuild finches site
+# Rebuilds the website when a release changes, so the version it shows matches the newest
+# installer. Uses two repository secrets with the build addresses; a missing one is skipped.
+name: Rebuild the website
 
 on:
   release:
@@ -19,7 +13,7 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Cloudflare builds
+      - name: Start the builds
         env:
           MAIN: ${{ secrets.CF_DEPLOY_HOOK_MAIN }}
           DEV: ${{ secrets.CF_DEPLOY_HOOK_DEV }}
