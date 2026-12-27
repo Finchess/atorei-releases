@@ -1,7 +1,7 @@
 # Atorei
 
-A project manager for Windows that keeps everything in one file on your PC: boards, pages and
-files for each project. No account, no cloud.
+A free, local-only project manager for Windows. Your boards and pages stay in one file on your PC,
+with no account and no cloud, and Atorei never uploads them.
 
 **[Download for Windows](https://github.com/Finchess/atorei-releases/releases/latest/download/Atorei-setup.exe)**
 · [Website](https://finchesstudios.g7kastiel.workers.dev/projects/atorei)
@@ -34,7 +34,7 @@ Atorei checks for new versions and asks before it installs one.
 
 ## Your data
 
-Your projects stay on your PC, and uninstalling leaves them in place. Atorei goes online to check for
+Atorei is local-only: your projects stay on your PC, and uninstalling leaves them in place. Atorei goes online to check for
 updates, which you can turn off, and to send feedback when you choose to. If you connect an AI
 assistant, it sends what it reads to its own provider. The
 [privacy page](https://finchesstudios.g7kastiel.workers.dev/projects/atorei/privacy) has the details.
