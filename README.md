@@ -4,8 +4,8 @@ A free, local-only project manager for Windows. Your boards and pages stay in on
 with no account and no cloud, and Atorei never uploads them.
 
 **[Download for Windows](https://github.com/Finchess/atorei-releases/releases/latest/download/Atorei-setup.exe)**
-· [Website](https://finchesstudios.g7kastiel.workers.dev/projects/atorei)
-· [Guide](https://finchesstudios.g7kastiel.workers.dev/projects/atorei/guide)
+· [Website](https://finchesstudios.com/projects/atorei)
+· [Guide](https://finchesstudios.com/projects/atorei/guide)
 · [What's new](https://github.com/Finchess/atorei-releases/releases)
 
 > **Alpha preview.** Atorei is free and still changing. It can have bugs, so please keep backups of
@@ -37,12 +37,12 @@ Atorei checks for new versions and asks before it installs one.
 Atorei is local-only: your projects stay on your PC, and uninstalling leaves them in place. Atorei goes online to check for
 updates, which you can turn off, and to send feedback when you choose to. If you connect an AI
 assistant, it sends what it reads to its own provider. The
-[privacy page](https://finchesstudios.g7kastiel.workers.dev/projects/atorei/privacy) has the details.
+[privacy page](https://finchesstudios.com/projects/atorei/privacy) has the details.
 
 ## Feedback, bugs and security
 
 Use **Settings › Help › Send feedback** in the app, or the
-[contact form](https://finchesstudios.g7kastiel.workers.dev/contact). Please report security problems
+[contact form](https://finchesstudios.com/contact). Please report security problems
 there too, not in a public issue.
 
 ## About this repository
